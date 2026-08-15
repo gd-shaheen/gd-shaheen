@@ -164,16 +164,6 @@ Working with:
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gd-shaheen&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gd-shaheen&layout=compact&theme=tokyonight)
-
----
-
-## 🤝 Let's Connect
-
 ## 🤝 Let's Connect
 
 <p align="left">

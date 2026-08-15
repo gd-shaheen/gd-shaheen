@@ -10,7 +10,7 @@
 
 I'm a **BS Artificial Intelligence student at COMSATS University Islamabad**, interested in **Machine Learning, Artificial Intelligence, Data Structures & Algorithms, and Full-Stack Development**.
 
-I'm focused on continuously improving my programming and problem-solving skills by learning, building projects, and gaining practical experience.
+I'm focused on improving my programming and problem-solving skills through continuous learning, hands-on projects, and practical experience.
 
 ---
 
@@ -46,6 +46,8 @@ I'm focused on continuously improving my programming and problem-solving skills 
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
 ### Databases & Tools
@@ -64,13 +66,20 @@ Currently building my foundation in:
 
 - Python for Machine Learning
 - NumPy & Pandas
+- Matplotlib & Seaborn
 - Data Preprocessing
 - Exploratory Data Analysis
 - Supervised Learning
 - Classification Algorithms
 - Model Evaluation
 - Machine Learning Projects
+---
 
+### 📌 Algorithms I've Learned
+
+- Linear Regression
+- Logistic Regression
+- Naive Bayes
 ---
 
 ## 🚀 Featured Projects
@@ -165,12 +174,18 @@ Working with:
 
 ## 🤝 Let's Connect
 
+## 🤝 Let's Connect
+
 <p align="left">
   <a href="https://github.com/gd-shaheen">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-   <a href="https://www.linkedin.com/in/gul-daraz-1a282b379">
-   <a href="gdshaheen111@gmail.com">
+  <a href="https://www.linkedin.com/in/gul-daraz-1a282b379">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:gdshaheen111@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
 
 ---

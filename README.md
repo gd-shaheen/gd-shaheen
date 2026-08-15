@@ -2,7 +2,7 @@
   <img src="./assets/profile.png" width="200" alt="G.D SHAHEEN">
 </p>
 
-<h1 align="center">Hi, I'm G.D SHAHEEN 👋</h1>
+<h1 align="center">Hi, I'm GUL DARAZ 👋</h1>
 
 <p align="center">
   🎓 BS Artificial Intelligence Student | 🤖 Machine Learning Enthusiast | 💻 Aspiring ML Engineer
